@@ -1,0 +1,56 @@
+body {
+    background-color: darkgrey;
+
+}
+
+main { 
+    display: flex;
+    min-width: 90%;
+    min-height: 90vh;
+}
+
+#area-esquerda {
+    background-color: rgb(65, 116, 136);
+    flex: 1;
+    border-radius: 20px 0px 0px 20px;
+    padding: 8px;
+
+}
+
+#area-direita {
+    background-color: burlywood;
+    flex: 1;
+    border-radius: 0px 20px 20px 0px;
+
+
+    background-image:url(image2.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no repeat;
+
+}
+
+form {
+display: flex;
+flex-direction: column;
+gap: 8px;
+width: 60%; 
+
+}
+
+button {
+    width: 120px;
+    height: 50px;
+    border: solid 1px #bc8c70;
+    background-color: #ffbe98;
+    border-radius: 8px;
+
+}
+
+input {
+    height: 35px;
+    border-radius: 8px;
+    border: 1px; solid #bc8c70;
+
+}
+
